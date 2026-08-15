@@ -1,0 +1,6 @@
+pandas>=2.0
+openpyxl>=3.1
+xlsxwriter>=3.0
+xlrd>=2.0
+chardet>=5.0
+tqdm>=4.65

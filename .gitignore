@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated locally — sample data is regenerable via generate_sample_data.py
+/output/
+/sample_data/raw_breach_data.xlsx
+/sample_data/full_names.xlsx
+/sample_data/raw_csvs/
